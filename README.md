@@ -10,6 +10,11 @@ React + Vite UI for the RAG chatbot. Connects to the backend for chat, session m
 - SCSS
 - lucide-react (icons)
 
+## Project Deployment
+**View Project**
+[view Demo project](https://rag-powered-chatbot-frontend-m5jbzw8kx.vercel.app)
+
+
 ### Clone the Repository
 
 ```bash
