@@ -9,12 +9,12 @@ export default defineConfig({
     host: true,
     proxy: {
       "/api": {
-        target: "http://localhost:3000",
+        target: "https://rag-powered-chatbot-backend-06v0.onrender.com",
         changeOrigin: true,
         secure: false,
       },
       "/socket.io": {
-        target: "http://localhost:3000",
+        target: "https://rag-powered-chatbot-backend-06v0.onrender.com",
         changeOrigin: true,
         ws: true,
       },
